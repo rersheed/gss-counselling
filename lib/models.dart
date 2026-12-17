@@ -256,6 +256,10 @@ class Career {
   final String? studyPaths;
   final List<String> skills;
   final bool isPublished;
+  final List<String> interestCodes; // Holland RIASEC letters, most important first
+  final List<String> skillTags; // keys from the assessment skills list
+  final List<String> utmeSubjects;
+  final String? olevelRequirements;
 
   Career({
     required this.id,
@@ -267,6 +271,10 @@ class Career {
     this.studyPaths,
     this.skills = const [],
     this.isPublished = true,
+    this.interestCodes = const [],
+    this.skillTags = const [],
+    this.utmeSubjects = const [],
+    this.olevelRequirements,
   });
 
   factory Career.fromMap(Map<String, dynamic> m) => Career(
@@ -279,6 +287,10 @@ class Career {
         studyPaths: m['study_paths'] as String?,
         skills: List<String>.from((m['skills'] as List?) ?? const []),
         isPublished: (m['is_published'] as bool?) ?? true,
+        interestCodes: List<String>.from((m['interest_codes'] as List?) ?? const []),
+        skillTags: List<String>.from((m['skill_tags'] as List?) ?? const []),
+        utmeSubjects: List<String>.from((m['utme_subjects'] as List?) ?? const []),
+        olevelRequirements: m['olevel_requirements'] as String?,
       );
 
   Map<String, dynamic> toRow() => {
@@ -290,5 +302,45 @@ class Career {
         'study_paths': studyPaths,
         'skills': skills,
         'is_published': isPublished,
+        'interest_codes': interestCodes,
+        'skill_tags': skillTags,
+        'utme_subjects': utmeSubjects,
+        'olevel_requirements': olevelRequirements,
       };
+}
+
+/// A saved result of the career assessment.
+class AssessmentRecord {
+  final int id;
+  final String studentId;
+  final Map<String, double> interestScores;
+  final List<String> skills;
+  final Map<String, String> grades;
+  final List<Map<String, dynamic>> results; // [{career_id, title, score}]
+  final DateTime createdAt;
+
+  AssessmentRecord({
+    required this.id,
+    required this.studentId,
+    required this.interestScores,
+    required this.skills,
+    required this.grades,
+    required this.results,
+    required this.createdAt,
+  });
+
+  factory AssessmentRecord.fromMap(Map<String, dynamic> m) => AssessmentRecord(
+        id: (m['id'] as num).toInt(),
+        studentId: m['student_id'] as String,
+        interestScores: {
+          for (final e in ((m['interest_scores'] as Map?) ?? const {}).entries)
+            e.key as String: (e.value as num).toDouble()
+        },
+        skills: List<String>.from((m['skills'] as List?) ?? const []),
+        grades: {
+          for (final e in ((m['grades'] as Map?) ?? const {}).entries) e.key as String: e.value as String
+        },
+        results: [for (final r in ((m['results'] as List?) ?? const [])) Map<String, dynamic>.from(r as Map)],
+        createdAt: DateTime.parse(m['created_at'] as String).toLocal(),
+      );
 }

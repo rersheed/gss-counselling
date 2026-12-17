@@ -145,6 +145,28 @@ class Api {
 
   static Future<void> deleteCareer(int id) => db.from('careers').delete().eq('id', id);
 
+  // ---------------- Career assessment ----------------
+  static Future<void> saveAssessment({
+    required Map<String, double> interestScores,
+    required List<String> skills,
+    required Map<String, String> grades,
+    required List<Map<String, dynamic>> results,
+  }) =>
+      db.from('career_assessments').insert({
+        'interest_scores': interestScores,
+        'skills': skills,
+        'grades': grades,
+        'results': results,
+      });
+
+  /// Latest assessment of the signed-in student, or of [studentId] (staff only).
+  static Future<AssessmentRecord?> latestAssessment({String? studentId}) async {
+    var q = db.from('career_assessments').select();
+    if (studentId != null) q = q.eq('student_id', studentId);
+    final rows = await q.order('created_at', ascending: false).limit(1);
+    return rows.isEmpty ? null : AssessmentRecord.fromMap(rows.first);
+  }
+
   // ---------------- Shared ----------------
   static Stream<List<Message>> messages(String caseId) => db
       .from('messages')

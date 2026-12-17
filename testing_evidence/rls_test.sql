@@ -104,6 +104,17 @@ insert into appointments (slot_start, reason) values (now() + interval '1 day', 
 \echo RESULT|RLS07|PASS|Student requests a session
 \endif
 
+insert into career_assessments (interest_scores, skills, grades, results)
+values ('{"R":0.25,"I":1,"A":0.5,"S":0.88,"E":0.38,"C":0.5}', array['science','helping'],
+        '{"Biology":"A1","Chemistry":"B2"}', '[{"career_id":1,"title":"Medicine and Surgery","score":91}]');
+\set ok f
+select count(*) = 1 as ok from career_assessments \gset
+\if :ok
+\echo RESULT|RLS31|PASS|Student saves a career test result and reads it back
+\else
+\echo RESULT|RLS31|FAIL|Student could not save or read own career test result
+\endif
+
 insert into appointments (slot_start, reason, status) values (now() + interval '1 day', 'self-confirm', 'confirmed');
 \if :ERROR
 \echo RESULT|RLS08|PASS|Student cannot create an already-confirmed session (blocked)
@@ -162,6 +173,21 @@ select staff_inbox();
 \echo RESULT|RLS15|PASS|Student cannot read the staff inbox (blocked)
 \else
 \echo RESULT|RLS15|FAIL|Student read the staff inbox
+\endif
+
+\set ok f
+select count(*) = 0 as ok from career_assessments \gset
+\if :ok
+\echo RESULT|RLS32|PASS|Another student cannot see the career test results of Student A
+\else
+\echo RESULT|RLS32|FAIL|Another student could see the career test results of Student A
+\endif
+
+insert into career_assessments (student_id, interest_scores) values ('00000000-0000-0000-0000-0000000000a1', '{}');
+\if :ERROR
+\echo RESULT|RLS33|PASS|A student cannot save a career test result in the name of another student (blocked)
+\else
+\echo RESULT|RLS33|FAIL|A student saved a result for another student
 \endif
 
 -- ================= Counsellor =================
@@ -250,6 +276,37 @@ select * from reveal_case_identity(:'anon_case', 'curious');
 \echo RESULT|RLS25|FAIL|Counsellor revealed an anonymous identity
 \endif
 
+\set ok f
+select count(*) >= 1 as ok from career_assessments where student_id = '00000000-0000-0000-0000-0000000000a1' \gset
+\if :ok
+\echo RESULT|RLS34|PASS|Counsellor can read the career test results of students
+\else
+\echo RESULT|RLS34|FAIL|Counsellor cannot read career test results
+\endif
+
+insert into career_assessments (student_id, interest_scores) values (auth.uid(), '{}');
+\if :ERROR
+\echo RESULT|RLS35|PASS|Counsellor cannot create career test results (students only)
+\else
+\echo RESULT|RLS35|FAIL|Counsellor created a career test result
+\endif
+
+update careers set interest_codes = array['X'] where title = 'Law';
+\if :ERROR
+\echo RESULT|RLS36|PASS|Career interest codes must be valid RIASEC letters (invalid value refused)
+\else
+\echo RESULT|RLS36|FAIL|An invalid interest code was accepted
+\endif
+
+\set ok f
+select (interest_codes = array['I','S'] and cardinality(utme_subjects) = 4 and olevel_requirements is not null) as ok
+  from careers where title = 'Medicine and Surgery' \gset
+\if :ok
+\echo RESULT|RLS37|PASS|Career records hold interest codes and educational requirements (O level and UTME)
+\else
+\echo RESULT|RLS37|FAIL|Career educational requirements missing
+\endif
+
 -- ================= Student A again =================
 set request.jwt.claim.sub = '00000000-0000-0000-0000-0000000000a1';
 \set ok f
@@ -294,9 +351,10 @@ select count(*) = 1 as ok from identity_reveals where case_id = :'anon_case' \gs
 reset request.jwt.claim.sub;
 set role anon;
 \set ok f
-select (select count(*) from careers) = 0 and (select count(*) from helplines) = 0 and (select count(*) from profiles) = 0 as ok \gset
+select (select count(*) from careers) = 0 and (select count(*) from helplines) = 0 and (select count(*) from profiles) = 0
+   and (select count(*) from career_assessments) = 0 as ok \gset
 \if :ok
-\echo RESULT|RLS30|PASS|A user who is not signed in sees no careers, help lines or profiles
+\echo RESULT|RLS30|PASS|A user who is not signed in sees no careers, help lines, profiles or test results
 \else
 \echo RESULT|RLS30|FAIL|Unauthenticated access returned data
 \endif

@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import '../../models.dart';
 import '../../services/api.dart';
+import '../../services/recommender.dart';
 import '../../theme.dart';
 import '../../widgets/common.dart';
 
@@ -40,6 +41,16 @@ class _StudentsScreenState extends State<StudentsScreen> {
             subtitle: Text([s.admissionNo, s.className].whereType<String>().join(' · ')),
           ),
           const Divider(),
+          ListTile(
+            key: const ValueKey('student-assessment'),
+            leading: const Icon(Icons.auto_awesome_rounded, color: AppColors.primary),
+            title: const Text('Career test result'),
+            subtitle: const Text('Latest interests, skills, grades and matches'),
+            onTap: () {
+              Navigator.pop(sheet);
+              Navigator.push(context, MaterialPageRoute(builder: (_) => StudentAssessmentScreen(student: s)));
+            },
+          ),
           ListTile(
             leading: const Icon(Icons.pin_rounded),
             title: const Text('Reset PIN'),
@@ -379,4 +390,75 @@ class _BulkAddStudentsScreenState extends State<BulkAddStudentsScreen> {
       ]),
     );
   }
+}
+
+/// Counsellor's view of a student's latest career test.
+class StudentAssessmentScreen extends StatelessWidget {
+  final Profile student;
+  const StudentAssessmentScreen({super.key, required this.student});
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        appBar: AppBar(title: Text(student.fullName)),
+        body: FutureBuilder<AssessmentRecord?>(
+          future: Api.latestAssessment(studentId: student.id),
+          builder: (context, snap) {
+            if (snap.hasError) return ErrorRetry(snap.error!, () => (context as Element).markNeedsBuild());
+            if (!snap.hasData && snap.connectionState != ConnectionState.done) {
+              return const Center(child: CircularProgressIndicator());
+            }
+            final a = snap.data;
+            if (a == null) {
+              return const EmptyState(
+                icon: Icons.auto_awesome_rounded,
+                title: 'No career test yet',
+                message: 'This student has not taken the career test.',
+              );
+            }
+            final areas = Recommender.topAreas(a.interestScores);
+            return ListView(padding: const EdgeInsets.fromLTRB(18, 4, 18, 30), children: [
+              Text('Taken ${niceDate(a.createdAt)}', style: const TextStyle(color: AppColors.muted)),
+              const SectionTitle('Interests'),
+              SoftCard(
+                child: Column(children: [
+                  for (final code in areas)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 6),
+                      child: Row(children: [
+                        SizedBox(width: 110, child: Text(interestArea(code).name)),
+                        Expanded(
+                          child: LinearProgressIndicator(
+                            value: a.interestScores[code] ?? 0,
+                            minHeight: 8,
+                            borderRadius: BorderRadius.circular(6),
+                            backgroundColor: AppColors.line,
+                            color: AppColors.primary,
+                          ),
+                        ),
+                        SizedBox(
+                            width: 44,
+                            child: Text('${((a.interestScores[code] ?? 0) * 100).round()}%',
+                                textAlign: TextAlign.right)),
+                      ]),
+                    ),
+                ]),
+              ),
+              const SectionTitle('Skills the student chose'),
+              Text(a.skills.isEmpty ? 'None chosen' : a.skills.map(skillLabel).join(', ')),
+              const SectionTitle('Grades entered'),
+              Text(a.grades.isEmpty
+                  ? 'No grades entered'
+                  : a.grades.entries.map((e) => '${e.key}: ${e.value}').join(' · ')),
+              const SectionTitle('Top matches at the time'),
+              for (final r in a.results)
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.work_outline_rounded),
+                  title: Text('${r['title']}'),
+                  trailing: Text('${r['score']}%', style: const TextStyle(fontWeight: FontWeight.w800)),
+                ),
+            ]);
+          },
+        ),
+      );
 }

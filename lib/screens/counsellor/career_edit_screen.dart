@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../models.dart';
 import '../../services/api.dart';
+import '../../services/recommender.dart';
 import '../../theme.dart';
 import '../../widgets/common.dart';
 
@@ -21,6 +22,10 @@ class _CareerEditScreenState extends State<CareerEditScreen> {
   late final _subjects = TextEditingController(text: widget.career?.ssceSubjects.join(', '));
   late final _paths = TextEditingController(text: widget.career?.studyPaths);
   late final _skills = TextEditingController(text: widget.career?.skills.join(', '));
+  late final _utme = TextEditingController(text: widget.career?.utmeSubjects.join(', '));
+  late final _olevel = TextEditingController(text: widget.career?.olevelRequirements);
+  late final List<String> _codes = [...?widget.career?.interestCodes];
+  late final Set<String> _tags = {...?widget.career?.skillTags};
   late String _stream = widget.career?.stream ?? 'science';
   late bool _published = widget.career?.isPublished ?? true;
   bool _busy = false;
@@ -41,6 +46,10 @@ class _CareerEditScreenState extends State<CareerEditScreen> {
         studyPaths: _paths.text.trim().isEmpty ? null : _paths.text.trim(),
         skills: _split(_skills.text),
         isPublished: _published,
+        interestCodes: _codes,
+        skillTags: _tags.toList(),
+        utmeSubjects: _split(_utme.text),
+        olevelRequirements: _olevel.text.trim().isEmpty ? null : _olevel.text.trim(),
       );
       await Api.upsertCareer(c, id: widget.career?.id);
       if (!mounted) return;
@@ -123,6 +132,21 @@ class _CareerEditScreenState extends State<CareerEditScreen> {
             ),
             const SizedBox(height: 12),
             TextFormField(
+              controller: _utme,
+              maxLines: 2,
+              decoration: inputDeco('JAMB UTME subjects, separated by commas (optional)',
+                  helper: 'e.g. Use of English, Biology, Chemistry, Physics'),
+            ),
+            const SizedBox(height: 12),
+            TextFormField(
+              controller: _olevel,
+              maxLines: 3,
+              maxLength: 600,
+              decoration: inputDeco("O'level requirement in words (optional)",
+                  hint: 'e.g. Five credits including English Language and Mathematics'),
+            ),
+            const SizedBox(height: 4),
+            TextFormField(
               controller: _paths,
               maxLines: 3,
               decoration: inputDeco('How to get there (optional)', hint: 'University, polytechnic, NCE, apprenticeship…'),
@@ -132,6 +156,36 @@ class _CareerEditScreenState extends State<CareerEditScreen> {
               controller: _skills,
               decoration: inputDeco('Helpful skills, separated by commas (optional)'),
             ),
+            const SizedBox(height: 16),
+            const Text('Interest areas (choose up to two, most important first)',
+                style: TextStyle(fontWeight: FontWeight.w700)),
+            const SizedBox(height: 6),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final a in interestAreas)
+                FilterChip(
+                  key: ValueKey('code-${a.code}'),
+                  label: Text(_codes.contains(a.code) ? '${_codes.indexOf(a.code) + 1}. ${a.name}' : a.name),
+                  selected: _codes.contains(a.code),
+                  onSelected: (on) => setState(() {
+                    if (on && _codes.length < 2) {
+                      _codes.add(a.code);
+                    } else if (!on) {
+                      _codes.remove(a.code);
+                    }
+                  }),
+                ),
+            ]),
+            const SizedBox(height: 16),
+            const Text('Skills used in matching', style: TextStyle(fontWeight: FontWeight.w700)),
+            const SizedBox(height: 6),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final o in skillOptions)
+                FilterChip(
+                  label: Text(o.label),
+                  selected: _tags.contains(o.key),
+                  onSelected: (on) => setState(() => on ? _tags.add(o.key) : _tags.remove(o.key)),
+                ),
+            ]),
             const SizedBox(height: 8),
             SwitchListTile(
               value: _published,

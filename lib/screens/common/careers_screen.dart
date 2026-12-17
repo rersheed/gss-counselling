@@ -6,7 +6,9 @@ import '../../services/api.dart';
 import '../../theme.dart';
 import '../../widgets/common.dart';
 import '../counsellor/career_edit_screen.dart';
+import '../../services/recommender.dart';
 import '../student/new_case_screen.dart';
+import '../student/recommendations_screen.dart';
 
 /// Career information library. Students browse and save careers;
 /// counsellors see the same list with add/edit controls.
@@ -104,6 +106,31 @@ class _CareersScreenState extends State<CareersScreen> {
             )
           : null,
       body: Column(children: [
+        if (!me.isStaff)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+            child: SoftCard(
+              key: const ValueKey('careers-assessment'),
+              color: AppColors.mint,
+              padding: const EdgeInsets.all(14),
+              onTap: () async {
+                await RecommendationsScreen.openLatest(context);
+                _load();
+              },
+              child: const Row(children: [
+                Icon(Icons.auto_awesome_rounded, color: AppColors.primary),
+                SizedBox(width: 12),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text('Find my career matches', style: TextStyle(fontWeight: FontWeight.w800)),
+                    Text('A short test of your interests, skills and grades',
+                        style: TextStyle(color: AppColors.muted, fontSize: 12.5)),
+                  ]),
+                ),
+                Icon(Icons.chevron_right_rounded),
+              ]),
+            ),
+          ),
         Padding(
           padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
           child: TextField(
@@ -218,7 +245,8 @@ class CareerDetailScreen extends StatefulWidget {
   final Career career;
   final bool saved;
   final VoidCallback? onToggleSave;
-  const CareerDetailScreen({super.key, required this.career, this.saved = false, this.onToggleSave});
+  final Recommendation? match; // set when opened from the student's career matches
+  const CareerDetailScreen({super.key, required this.career, this.saved = false, this.onToggleSave, this.match});
 
   @override
   State<CareerDetailScreen> createState() => _CareerDetailScreenState();
@@ -226,6 +254,33 @@ class CareerDetailScreen extends StatefulWidget {
 
 class _CareerDetailScreenState extends State<CareerDetailScreen> {
   late bool _saved = widget.saved;
+
+  @override
+  void initState() {
+    super.initState();
+    // Opened from the career matches: look up whether it is already saved.
+    if (widget.onToggleSave == null) {
+      Api.mySavedCareerIds().then((ids) {
+        if (mounted) setState(() => _saved = ids.contains(widget.career.id));
+      }).catchError((_) {});
+    }
+  }
+
+  Future<void> _toggleSave() async {
+    final was = _saved;
+    setState(() => _saved = !was);
+    if (widget.onToggleSave != null) {
+      widget.onToggleSave!();
+      return;
+    }
+    try {
+      was ? await Api.unsaveCareer(widget.career.id) : await Api.saveCareer(widget.career.id);
+    } catch (e) {
+      if (!mounted) return;
+      setState(() => _saved = was);
+      showError(context, e);
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -251,10 +306,7 @@ class _CareerDetailScreenState extends State<CareerDetailScreen> {
               key: const ValueKey('save-career'),
               tooltip: _saved ? 'Remove from my careers' : 'Save to my careers',
               icon: Icon(_saved ? Icons.favorite_rounded : Icons.favorite_border_rounded, color: AppColors.danger),
-              onPressed: () {
-                widget.onToggleSave?.call();
-                setState(() => _saved = !_saved);
-              },
+              onPressed: me.isStaff ? null : _toggleSave,
             ),
         ],
       ),
@@ -277,27 +329,66 @@ class _CareerDetailScreenState extends State<CareerDetailScreen> {
           const SectionTitle('What they do'),
           Text(c.whatTheyDo!, style: const TextStyle(height: 1.45, fontSize: 15)),
         ],
-        if (c.ssceSubjects.isNotEmpty) ...[
-          const SectionTitle('SSCE subjects usually needed (credit level)'),
-          Wrap(spacing: 8, runSpacing: 8, children: [
-            for (final s in c.ssceSubjects)
-              Chip(
-                label: Text(s),
-                backgroundColor: Colors.white,
-                side: const BorderSide(color: AppColors.line),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-              ),
-          ]),
-          const SizedBox(height: 8),
-          const Text(
-            'Requirements differ between institutions and change over time. Always confirm in the current '
-            'JAMB brochure and with the school counsellor.',
-            style: TextStyle(color: AppColors.muted, fontSize: 12.5),
+        if (widget.match != null) ...[
+          const SectionTitle('How well it matches you'),
+          SoftCard(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text('${widget.match!.percent}% match',
+                  style: const TextStyle(fontWeight: FontWeight.w900, fontSize: 20, color: AppColors.primary)),
+              const SizedBox(height: 8),
+              MatchBars(match: widget.match!),
+              for (final s in widget.match!.strengths)
+                _reason(Icons.check_circle_rounded, AppColors.primary, s),
+              for (final g in widget.match!.gaps) _reason(Icons.info_rounded, AppColors.amber, g),
+            ]),
           ),
         ],
-        if ((c.studyPaths ?? '').isNotEmpty) ...[
-          const SectionTitle('How to get there'),
-          Text(c.studyPaths!, style: const TextStyle(height: 1.45, fontSize: 15)),
+        if (c.interestCodes.isNotEmpty) ...[
+          const SectionTitle('Suits people who enjoy'),
+          for (final code in c.interestCodes)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: Text.rich(TextSpan(children: [
+                TextSpan(text: '${interestArea(code).name}: ', style: const TextStyle(fontWeight: FontWeight.w800)),
+                TextSpan(text: interestArea(code).plain),
+              ])),
+            ),
+        ],
+        if (c.ssceSubjects.isNotEmpty ||
+            c.utmeSubjects.isNotEmpty ||
+            (c.olevelRequirements ?? '').isNotEmpty ||
+            (c.studyPaths ?? '').isNotEmpty) ...[
+          const SectionTitle('Educational requirements'),
+          SoftCard(
+            key: const ValueKey('edu-requirements'),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              if ((c.olevelRequirements ?? '').isNotEmpty) ...[
+                const _ReqLabel("O'level (WAEC/NECO)"),
+                Text(c.olevelRequirements!, style: const TextStyle(height: 1.45)),
+                const SizedBox(height: 12),
+              ],
+              if (c.ssceSubjects.isNotEmpty) ...[
+                const _ReqLabel('SSCE subjects usually needed (credit level)'),
+                _chips(c.ssceSubjects),
+                const SizedBox(height: 12),
+              ],
+              if (c.utmeSubjects.isNotEmpty) ...[
+                const _ReqLabel('JAMB UTME subjects'),
+                _chips(c.utmeSubjects),
+                const SizedBox(height: 12),
+              ],
+              if ((c.studyPaths ?? '').isNotEmpty) ...[
+                const _ReqLabel('Where to study'),
+                Text(c.studyPaths!, style: const TextStyle(height: 1.45)),
+                const SizedBox(height: 12),
+              ],
+              const Text(
+                'Requirements differ between institutions and change over time. Always confirm in the current '
+                'JAMB brochure and with the school counsellor.',
+                style: TextStyle(color: AppColors.muted, fontSize: 12.5),
+              ),
+            ]),
+          ),
         ],
         if (c.skills.isNotEmpty) ...[
           const SectionTitle('Helpful skills'),
@@ -322,4 +413,33 @@ class _CareerDetailScreenState extends State<CareerDetailScreen> {
       ]),
     );
   }
+
+  Widget _chips(List<String> items) => Wrap(spacing: 8, runSpacing: 8, children: [
+        for (final s in items)
+          Chip(
+            label: Text(s),
+            backgroundColor: Colors.white,
+            side: const BorderSide(color: AppColors.line),
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+          ),
+      ]);
+
+  Widget _reason(IconData icon, Color color, String text) => Padding(
+        padding: const EdgeInsets.only(top: 4),
+        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Icon(icon, size: 16, color: color),
+          const SizedBox(width: 6),
+          Expanded(child: Text(text, style: const TextStyle(fontSize: 13.5, height: 1.3))),
+        ]),
+      );
+}
+
+class _ReqLabel extends StatelessWidget {
+  final String text;
+  const _ReqLabel(this.text);
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 6),
+        child: Text(text, style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.primaryDark)),
+      );
 }

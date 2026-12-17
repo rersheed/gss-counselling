@@ -9,6 +9,7 @@ import '../common/chat_screen.dart';
 import '../common/help_now_screen.dart';
 import 'new_case_screen.dart';
 import 'profile_screen.dart';
+import 'recommendations_screen.dart';
 
 class StudentHome extends StatefulWidget {
   final void Function(int tab) onGoTab;
@@ -188,6 +189,24 @@ class _StudentHomeState extends State<StudentHome> {
                 ),
               ),
             ]),
+            const SizedBox(height: 12),
+            SoftCard(
+              key: const ValueKey('home-assessment'),
+              onTap: () => RecommendationsScreen.openLatest(context),
+              color: AppColors.mint,
+              child: const Row(children: [
+                Icon(Icons.auto_awesome_rounded, color: AppColors.primary, size: 30),
+                SizedBox(width: 14),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text('Which career suits me?', style: TextStyle(fontWeight: FontWeight.w800, color: AppColors.ink)),
+                    Text('Take the career test and see your best matches',
+                        style: TextStyle(color: AppColors.muted, fontSize: 12.5)),
+                  ]),
+                ),
+                Icon(Icons.chevron_right_rounded, color: AppColors.primary),
+              ]),
+            ),
             const SizedBox(height: 12),
             SoftCard(
               key: const ValueKey('explore-careers'),
