@@ -1,0 +1,8 @@
+Setting up Edge Functions runtime...
+2026-12-17T11:14:52.163425718Z Serving functions on http://127.0.0.1:54321/functions/v1/<function-name>
+2026-12-17T11:14:52.163481862Z  - http://127.0.0.1:54321/functions/v1/manage-users
+2026-12-17T11:14:52.163485770Z Using supabase-edge-runtime-1.79.1 (compatible with Deno v2.1.4)
+2026-12-17T11:15:11.009487042Z serving the request with supabase/functions/manage-users
+2026-12-17T11:18:31.409446686Z wall clock duration warning: isolate: e801d35c-72a3-4fc8-a5bd-429b3a7bc119
+2026-12-17T11:18:31.445617848Z early termination has been triggered: isolate: e801d35c-72a3-4fc8-a5bd-429b3a7bc119
+2026-12-17T11:25:50.598877984Z serving the request with supabase/functions/manage-users

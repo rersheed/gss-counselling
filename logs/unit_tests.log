@@ -1,0 +1,25 @@
+00:00 +0: loading /home/runner/work/gss-counselling/gss-counselling/test/widget_test.dart
+00:00 +0: /home/runner/work/gss-counselling/gss-counselling/test/widget_test.dart: admission number becomes a login email (must match the Edge Function)
+00:00 +1: /home/runner/work/gss-counselling/gss-counselling/test/widget_test.dart: unknown topic falls back to "Something else"
+00:00 +2: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT01 login identity admission number is normalised into the login email
+00:00 +3: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT02 topics and streams unknown keys fall back safely
+00:00 +4: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT03 career model fromMap and toRow round-trip
+00:00 +5: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT04 unread logic a counsellor reply the student has not read is unread
+00:00 +6: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT04 unread logic read replies and the student's own messages are not unread
+00:00 +7: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT05 messages and appointments message parsing keeps sender role and hides student identity
+00:00 +8: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT05 messages and appointments appointment in the future is upcoming
+00:00 +9: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT06 time labels very recent times show "now"
+00:00 +10: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT07 interest scoring 24 statements, four for each of the six areas
+00:00 +11: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT07 interest scoring scores are answers divided by the maximum, per area
+00:00 +12: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT07 interest scoring wrong number of answers or invalid values are rejected
+00:00 +13: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT07 interest scoring interest fit weights the first code two-thirds
+00:00 +14: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT08 grades and academic fit grade points and credits follow the WAEC scale
+00:00 +15: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT08 grades and academic fit "or" requirements use the best grade among the alternatives
+00:00 +16: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT08 grades and academic fit missing subjects count as zero; no grades at all is neutral
+00:00 +17: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT09 ranking a science-minded student with good science grades gets Medicine first
+00:00 +18: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT09 ranking a commercial student with good accounting grades gets Accounting first
+00:00 +19: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT09 ranking weights add up to one and scores stay between 0 and 1
+00:00 +20: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT09 ranking unpublished careers are never recommended
+00:00 +21: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT10 assessment record and career fields saved assessment parses from the database row
+00:00 +22: /home/runner/work/gss-counselling/gss-counselling/test/unit_test.dart: UT10 assessment record and career fields career requirement fields round-trip
+00:00 +23: All tests passed!

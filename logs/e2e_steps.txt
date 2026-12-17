@@ -1,0 +1,23 @@
+I/flutter ( 6200): STEP|TC01|PASS|1056|Login screen is displayed
+I/flutter ( 6200): STEP|TC02|PASS|8640|Student logs in with admission number and PIN
+I/flutter ( 6200): STEP|TC03|PASS|8491|Student updates profile: preferred stream and career interests
+I/flutter ( 6200): STEP|TC04|PASS|36563|Student takes the career interest assessment (24 statements)
+I/flutter ( 6200): STEP|TC05|PASS|6414|Student selects skills
+I/flutter ( 6200): STEP|TC06|PASS|20029|Student enters latest grades (academic performance)
+I/flutter ( 6200): STEP|TC07|PASS|3152|System recommends careers ranked by match, with reasons
+I/flutter ( 6200): STEP|TC08|PASS|7231|Student opens a recommended career: match breakdown and educational requirements
+I/flutter ( 6200): STEP|TC09|PASS|2627|Student browses the career information database by stream
+I/flutter ( 6200): STEP|TC10|PASS|12937|Student sends a career guidance request to the counsellor
+I/flutter ( 6200): STEP|TC11|PASS|8813|Student requests a counselling session
+I/flutter ( 6200): STEP|TC12|PASS|5284|Student reads self-help tips and opens the Get help now screen
+I/flutter ( 6200): STEP|TC13|PASS|4331|Student logs out
+I/flutter ( 6200): STEP|TC14|PASS|6536|Counsellor logs in and sees the dashboard
+I/flutter ( 6200): STEP|TC15|PASS|2839|Counsellor sees the career request in the inbox; anonymous case shows no name
+I/flutter ( 6200): STEP|TC16|PASS|5704|Counsellor replies to the career guidance request
+I/flutter ( 6200): STEP|TC17|PASS|7772|Counsellor confirms the session request
+I/flutter ( 6200): STEP|TC18|PASS|6061|Counsellor views the student's career test result
+I/flutter ( 6200): STEP|TC19|PASS|11626|Counsellor registers a new student and receives a PIN
+I/flutter ( 6200): STEP|TC20|PASS|10516|Counsellor manages career information including requirements and matching fields
+I/flutter ( 6200): STEP|TC21|PASS|4364|Counsellor logs out
+I/flutter ( 6200): STEP|TC22|PASS|10800|Student receives the counsellor reply and the confirmed session
+I/flutter ( 6200): STEP|TC23|PASS|3904|Student reopens the last career test result from the Careers tab

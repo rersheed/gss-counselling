@@ -1,0 +1,486 @@
+Resolving dependencies...
+Downloading packages...
+  flutter_lints 5.0.0 (6.0.0 available)
+  lints 5.1.1 (6.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.16 available)
+  vector_math 2.4.3 (2.4.4 available)
+Got dependencies!
+5 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleDebug'...                          
+Loading package information...                                                  
+Loading local repository...                                                     
+[                                       ] 3% Loading local repository...        
+[                                       ] 3% Fetch remote repository...         
+[=                                      ] 3% Fetch remote repository...         
+[=                                      ] 4% Fetch remote repository...         
+[=                                      ] 5% Fetch remote repository...         
+[==                                     ] 5% Fetch remote repository...         
+[==                                     ] 6% Fetch remote repository...         
+[==                                     ] 7% Fetch remote repository...         
+[==                                     ] 7% Computing updates...               
+[===                                    ] 8% Computing updates...               
+[===                                    ] 10% Computing updates...              
+[===                                    ] 10% Installing NDK (Side by side) 28.2
+[===                                    ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 10% Downloading android-ndk-r28c-linux
+[====                                   ] 11% Downloading android-ndk-r28c-linux
+[====                                   ] 12% Downloading android-ndk-r28c-linux
+[=====                                  ] 13% Downloading android-ndk-r28c-linux
+[=====                                  ] 14% Downloading android-ndk-r28c-linux
+[=====                                  ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 15% Downloading android-ndk-r28c-linux
+[======                                 ] 16% Downloading android-ndk-r28c-linux
+[======                                 ] 17% Downloading android-ndk-r28c-linux
+[=======                                ] 18% Downloading android-ndk-r28c-linux
+[=======                                ] 19% Downloading android-ndk-r28c-linux
+[=======                                ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 20% Downloading android-ndk-r28c-linux
+[========                               ] 21% Downloading android-ndk-r28c-linux
+[========                               ] 22% Downloading android-ndk-r28c-linux
+[=========                              ] 23% Downloading android-ndk-r28c-linux
+[=========                              ] 24% Downloading android-ndk-r28c-linux
+[=========                              ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 25% Downloading android-ndk-r28c-linux
+[==========                             ] 26% Downloading android-ndk-r28c-linux
+[==========                             ] 27% Downloading android-ndk-r28c-linux
+[===========                            ] 28% Downloading android-ndk-r28c-linux
+[===========                            ] 29% Downloading android-ndk-r28c-linux
+[===========                            ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 30% Downloading android-ndk-r28c-linux
+[============                           ] 31% Downloading android-ndk-r28c-linux
+[============                           ] 32% Downloading android-ndk-r28c-linux
+[============                           ] 33% Downloading android-ndk-r28c-linux
+[============                           ] 33% Unzipping...                      
+[============                           ] 33% Unzipping... android-ndk-r28c/    
+[============                           ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/READ
+[=============                          ] 33% Unzipping... android-ndk-r28c/meta
+[=============                          ] 33% Unzipping... android-ndk-r28c/shad
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/wrap
+[=============                          ] 33% Unzipping... android-ndk-r28c/ndk-
+[=============                          ] 33% Unzipping... android-ndk-r28c/tool
+[=============                          ] 34% Unzipping... android-ndk-r28c/tool
+[=============                          ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 35% Unzipping... android-ndk-r28c/tool
+[==============                         ] 36% Unzipping... android-ndk-r28c/tool
+[==============                         ] 37% Unzipping... android-ndk-r28c/tool
+[===============                        ] 38% Unzipping... android-ndk-r28c/tool
+[===============                        ] 39% Unzipping... android-ndk-r28c/tool
+[===============                        ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 40% Unzipping... android-ndk-r28c/tool
+[================                       ] 41% Unzipping... android-ndk-r28c/tool
+[================                       ] 42% Unzipping... android-ndk-r28c/tool
+[=================                      ] 43% Unzipping... android-ndk-r28c/tool
+[=================                      ] 44% Unzipping... android-ndk-r28c/tool
+[=================                      ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 45% Unzipping... android-ndk-r28c/tool
+[==================                     ] 46% Unzipping... android-ndk-r28c/tool
+[==================                     ] 47% Unzipping... android-ndk-r28c/tool
+[===================                    ] 48% Unzipping... android-ndk-r28c/tool
+[===================                    ] 49% Unzipping... android-ndk-r28c/tool
+[===================                    ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 50% Unzipping... android-ndk-r28c/tool
+[====================                   ] 51% Unzipping... android-ndk-r28c/tool
+[====================                   ] 52% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 53% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/tool
+[=====================                  ] 54% Unzipping... android-ndk-r28c/buil
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/NOTI
+[=====================                  ] 54% Unzipping... android-ndk-r28c/pyth
+[=====================                  ] 54% Unzipping... android-ndk-r28c/preb
+[=====================                  ] 54% Unzipping... android-ndk-r28c/ndk-
+[=====================                  ] 54% Unzipping... android-ndk-r28c/sour
+[=====================                  ] 54% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/simp
+[=====================                  ] 55% Unzipping... android-ndk-r28c/CHAN
+[=======================================] 100% Unzipping... android-ndk-r28c/CHA
+
+Checking the license for package CMake 3.22.1 in /usr/local/lib/android/sdk/licenses
+License for package CMake 3.22.1 accepted.
+Preparing "Install CMake 3.22.1 v.3.22.1".
+"Install CMake 3.22.1 v.3.22.1" ready.
+Installing CMake 3.22.1 in /usr/local/lib/android/sdk/cmake/3.22.1
+"Install CMake 3.22.1 v.3.22.1" complete.
+"Install CMake 3.22.1 v.3.22.1" finished.
+Running Gradle task 'assembleDebug'...                            321.6s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...          788ms
+D/FlutterRenderer( 6200): Width is zero. 0,0
+D/FlutterRenderer( 6200): Width is zero. 0,0
+D/FlutterJNI( 6200): Sending viewport metrics to the engine.
+D/FlutterJNI( 6200): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:33197/t4TRFGCUWwk=/
+VMServiceFlutterDriver: Isolate found with number: 8998860406007403
+VMServiceFlutterDriver: Isolate 8998860406007403 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 6200): 00:00 +0: Full student and counsellor journey
+VMServiceFlutterDriver: Connected to Flutter application.
+I/flutter ( 6200): supabase.supabase_flutter: INFO: ***** Supabase init completed ***** 
+D/ProfileInstaller( 6200): Installing profile for ng.sch.gssus.gss_counselling
+D/FlutterJNI( 6200): Sending viewport metrics to the engine.
+D/CompatibilityChangeReporter( 6200): Compat change id reported: 236825255; UID 10192; state: ENABLED
+D/EGL_emulation( 6200): app_time_stats: avg=1637.87ms min=1496.91ms max=1778.83ms count=2
+I/flutter ( 6200): STEP|TC01|PASS|1056|Login screen is displayed
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:fa4fe8c0: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:fa4fe8c0: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F....ID 0,0-1080,2337 #1} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:89f87c90: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:89f87c90: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F....ID 0,0-1080,2337 #1} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=1601.95ms min=743.28ms max=2962.25ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=372.89ms min=180.74ms max=725.15ms count=5
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1aed48d7: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1aed48d7: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1bb96f29: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1bb96f29: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=265.47ms min=71.38ms max=382.43ms count=4
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:107f87bf: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:107f87bf: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=346.65ms min=270.10ms max=451.86ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=277.42ms min=31.27ms max=964.02ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=380.15ms min=268.38ms max=526.20ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=309.88ms min=57.14ms max=1158.41ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=7556.38ms min=7556.38ms max=7556.38ms count=1
+I/flutter ( 6200): STEP|TC02|PASS|8640|Student logs in with admission number and PIN
+D/EGL_emulation( 6200): app_time_stats: avg=323.27ms min=64.92ms max=601.34ms count=4
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=1545.85ms min=1545.85ms max=1545.85ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=175.01ms min=42.80ms max=330.51ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=288.32ms min=250.25ms max=322.91ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=176.32ms min=61.95ms max=318.17ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=177.45ms min=24.85ms max=346.99ms count=6
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:13677cdf: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:13677cdf: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b9be6bd: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b9be6bd: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1} is not served.
+I/AssistStructure( 6200): Flattened final assist data: 588 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 6200): app_time_stats: avg=254.39ms min=48.09ms max=355.00ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=174.92ms min=37.44ms max=315.00ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=6326.05ms min=6326.05ms max=6326.05ms count=1
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:98f9858e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:98f9858e: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=339.06ms min=89.64ms max=618.27ms count=3
+I/flutter ( 6200): STEP|TC03|PASS|8491|Student updates profile: preferred stream and career interests
+D/EGL_emulation( 6200): app_time_stats: avg=272.64ms min=80.16ms max=428.35ms count=4
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=200.62ms min=79.55ms max=343.98ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=267.12ms min=107.84ms max=373.12ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=169.56ms min=64.92ms max=324.38ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=176.09ms min=67.72ms max=334.09ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=174.05ms min=78.23ms max=386.36ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=261.69ms min=104.51ms max=369.92ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=207.97ms min=56.24ms max=349.00ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=172.24ms min=81.67ms max=310.69ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=226.42ms min=66.07ms max=629.46ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=11382.13ms min=11382.13ms max=11382.13ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=410.42ms min=266.06ms max=610.87ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=191.70ms min=63.35ms max=351.81ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=166.91ms min=69.32ms max=318.78ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=183.59ms min=59.82ms max=332.50ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=171.49ms min=67.95ms max=345.25ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=211.84ms min=65.08ms max=345.34ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=244.34ms min=71.88ms max=353.40ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=168.20ms min=64.00ms max=317.81ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=180.23ms min=67.13ms max=341.10ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=168.70ms min=59.52ms max=355.66ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=255.67ms min=100.15ms max=341.83ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=216.69ms min=63.21ms max=391.85ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=182.77ms min=62.39ms max=347.15ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=166.88ms min=61.38ms max=321.43ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=177.73ms min=69.17ms max=346.92ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=172.27ms min=64.96ms max=329.34ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=263.37ms min=91.37ms max=379.68ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=200.30ms min=60.58ms max=329.30ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=167.14ms min=60.90ms max=306.50ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=179.98ms min=70.31ms max=329.32ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=168.17ms min=59.92ms max=324.65ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=208.46ms min=58.79ms max=321.82ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=241.48ms min=76.82ms max=354.76ms count=5
+I/flutter ( 6200): STEP|TC04|PASS|36563|Student takes the career interest assessment (24 statements)
+D/EGL_emulation( 6200): app_time_stats: avg=171.70ms min=24.42ms max=314.39ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=175.64ms min=18.89ms max=318.97ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=166.69ms min=18.54ms max=328.01ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=188.35ms min=20.12ms max=330.83ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=30624.32ms min=30624.32ms max=30624.32ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=587.73ms min=566.63ms max=608.84ms count=2
+D/EGL_emulation( 6200): app_time_stats: avg=177.13ms min=67.06ms max=315.31ms count=6
+I/flutter ( 6200): STEP|TC05|PASS|6414|Student selects skills
+D/EGL_emulation( 6200): app_time_stats: avg=303.46ms min=261.96ms max=370.11ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=202.87ms min=100.06ms max=516.66ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=259.50ms min=114.16ms max=339.76ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=220.76ms min=69.66ms max=521.90ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=175.64ms min=83.18ms max=328.42ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=367.69ms min=265.74ms max=512.66ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=205.58ms min=71.30ms max=514.46ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=250.06ms min=83.67ms max=335.46ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=241.09ms min=125.94ms max=490.99ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=186.68ms min=79.85ms max=350.68ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=327.14ms min=280.74ms max=379.72ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=211.73ms min=84.32ms max=483.33ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=172.56ms min=75.37ms max=302.03ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=355.84ms min=272.24ms max=470.06ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=215.69ms min=91.71ms max=510.85ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=254.94ms min=102.44ms max=329.11ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=174.79ms min=73.57ms max=510.66ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=21641.06ms min=21641.06ms max=21641.06ms count=1
+I/flutter ( 6200): STEP|TC06|PASS|20029|Student enters latest grades (academic performance)
+D/EGL_emulation( 6200): app_time_stats: avg=365.60ms min=113.34ms max=606.63ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=171.19ms min=65.16ms max=362.88ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=377.11ms min=265.96ms max=626.73ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=3127.83ms min=3127.83ms max=3127.83ms count=1
+I/flutter ( 6200): STEP|TC07|PASS|3152|System recommends careers ranked by match, with reasons
+D/EGL_emulation( 6200): app_time_stats: avg=415.42ms min=250.65ms max=620.41ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=216.42ms min=59.83ms max=622.09ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=2545.98ms min=2545.98ms max=2545.98ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=593.35ms min=569.44ms max=617.27ms count=2
+D/EGL_emulation( 6200): app_time_stats: avg=2074.84ms min=2074.84ms max=2074.84ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=487.62ms min=282.35ms max=601.37ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=175.75ms min=48.12ms max=324.04ms count=6
+I/flutter ( 6200): STEP|TC08|PASS|7231|Student opens a recommended career: match breakdown and educational requirements
+D/EGL_emulation( 6200): app_time_stats: avg=158.63ms min=48.02ms max=465.55ms count=8
+D/EGL_emulation( 6200): app_time_stats: avg=263.66ms min=133.43ms max=338.26ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=258.73ms min=27.99ms max=623.37ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=5252.76ms min=5252.76ms max=5252.76ms count=1
+I/flutter ( 6200): STEP|TC09|PASS|2627|Student browses the career information database by stream
+D/EGL_emulation( 6200): app_time_stats: avg=398.50ms min=267.33ms max=602.95ms count=3
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=217.75ms min=46.27ms max=533.33ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=105.08ms min=92.73ms max=130.20ms count=10
+D/EGL_emulation( 6200): app_time_stats: avg=97.43ms min=91.31ms max=119.96ms count=11
+D/EGL_emulation( 6200): app_time_stats: avg=99.78ms min=92.68ms max=111.49ms count=11
+D/EGL_emulation( 6200): app_time_stats: avg=144.56ms min=48.53ms max=322.01ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=188.96ms min=57.25ms max=309.30ms count=6
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:fee87a20: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:fee87a20: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:deb8c89: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:deb8c89: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=342.28ms min=39.63ms max=617.77ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=9128.47ms min=9128.47ms max=9128.47ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=396.29ms min=275.28ms max=604.94ms count=3
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1f040491: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1f040491: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=226.56ms min=64.35ms max=615.72ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=2551.51ms min=2551.51ms max=2551.51ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=205.93ms min=49.57ms max=466.14ms count=5
+I/flutter ( 6200): STEP|TC10|PASS|12937|Student sends a career guidance request to the counsellor
+D/EGL_emulation( 6200): app_time_stats: avg=224.28ms min=91.22ms max=318.75ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=178.53ms min=61.58ms max=307.71ms count=6
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=169.99ms min=37.08ms max=320.98ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=167.89ms min=24.76ms max=322.10ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=303.87ms min=265.93ms max=327.70ms count=4
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:ea034b6e: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:ea034b6e: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:37806456: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:37806456: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/AssistStructure( 6200): Flattened final assist data: 400 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 6200): app_time_stats: avg=148.96ms min=23.14ms max=315.10ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=309.23ms min=265.90ms max=325.92ms count=4
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:5e2e895c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:5e2e895c: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=222.32ms min=55.25ms max=615.43ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=10083.67ms min=10083.67ms max=10083.67ms count=1
+I/flutter ( 6200): STEP|TC11|PASS|8813|Student requests a counselling session
+D/EGL_emulation( 6200): app_time_stats: avg=387.63ms min=267.76ms max=562.73ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=189.23ms min=79.77ms max=309.49ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=203.61ms min=66.63ms max=337.93ms count=5
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=203.53ms min=70.93ms max=296.71ms count=5
+I/flutter ( 6200): STEP|TC12|PASS|5284|Student reads self-help tips and opens the Get help now screen
+D/EGL_emulation( 6200): app_time_stats: avg=150.92ms min=30.26ms max=387.84ms count=8
+D/EGL_emulation( 6200): app_time_stats: avg=268.73ms min=153.91ms max=334.12ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=208.63ms min=91.00ms max=325.79ms count=6
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/flutter ( 6200): supabase.auth: INFO: Signing out user with scope: local 
+D/EGL_emulation( 6200): app_time_stats: avg=183.26ms min=80.56ms max=329.21ms count=7
+I/flutter ( 6200): STEP|TC13|PASS|4331|Student logs out
+D/EGL_emulation( 6200): app_time_stats: avg=170.50ms min=40.26ms max=319.21ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=167.13ms min=29.73ms max=319.57ms count=6
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:c28503aa: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:c28503aa: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=256.20ms min=34.01ms max=347.64ms count=5
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b6c5ba6b: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b6c5ba6b: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=247.05ms min=43.77ms max=339.32ms count=5
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:57587d3e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:57587d3e: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=212.22ms min=15.86ms max=641.29ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=462.78ms min=313.16ms max=626.22ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=16146.20ms min=16146.20ms max=16146.20ms count=1
+I/flutter ( 6200): STEP|TC14|PASS|6536|Counsellor logs in and sees the dashboard
+D/EGL_emulation( 6200): app_time_stats: avg=398.44ms min=300.07ms max=594.57ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=229.50ms min=72.76ms max=625.55ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=2809.19ms min=2809.19ms max=2809.19ms count=1
+I/flutter ( 6200): STEP|TC15|PASS|2839|Counsellor sees the career request in the inbox; anonymous case shows no name
+D/EGL_emulation( 6200): app_time_stats: avg=406.46ms min=259.95ms max=624.56ms count=3
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=178.49ms min=26.75ms max=316.73ms count=7
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:67c4a547: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:67c4a547: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b33531dd: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b33531dd: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/AssistStructure( 6200): Flattened final assist data: 476 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 6200): app_time_stats: avg=257.83ms min=29.93ms max=341.74ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=224.43ms min=21.87ms max=631.01ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=5111.20ms min=5111.20ms max=5111.20ms count=1
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:bf210ad7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:bf210ad7: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 6200): STEP|TC16|PASS|5704|Counsellor replies to the career guidance request
+D/EGL_emulation( 6200): app_time_stats: avg=243.50ms min=84.88ms max=320.12ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=201.23ms min=89.92ms max=327.55ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=240.45ms min=84.22ms max=329.14ms count=5
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:9a4da8c4: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:9a4da8c4: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=173.11ms min=58.05ms max=305.23ms count=6
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:7db95fbe: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:7db95fbe: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/AssistStructure( 6200): Flattened final assist data: 400 bytes, containing 1 windows, 3 views
+D/EGL_emulation( 6200): app_time_stats: avg=259.51ms min=61.67ms max=339.10ms count=5
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b2c6570d: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b2c6570d: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=185.00ms min=45.75ms max=318.71ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=222.57ms min=45.98ms max=618.12ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=8394.76ms min=8394.76ms max=8394.76ms count=1
+I/gss_counselling( 6200): NativeAlloc concurrent copying GC freed 11037(547KB) AllocSpace objects, 16(2132KB) LOS objects, 49% free, 2849KB/5699KB, paused 92us,12us total 110.492ms
+I/flutter ( 6200): STEP|TC17|PASS|7772|Counsellor confirms the session request
+D/EGL_emulation( 6200): app_time_stats: avg=386.61ms min=266.66ms max=574.57ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=180.95ms min=43.57ms max=311.83ms count=7
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=179.80ms min=49.32ms max=317.40ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=169.60ms min=77.35ms max=315.66ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=5432.90ms min=5432.90ms max=5432.90ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=397.40ms min=289.81ms max=608.10ms count=3
+I/flutter ( 6200): STEP|TC18|PASS|6061|Counsellor views the student's career test result
+D/EGL_emulation( 6200): app_time_stats: avg=235.65ms min=30.70ms max=469.61ms count=5
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=178.07ms min=27.01ms max=331.91ms count=6
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1423b8a3: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1423b8a3: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:5e068b74: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:5e068b74: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=252.66ms min=35.23ms max=360.05ms count=5
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:dc89eb20: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:dc89eb20: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:17753861: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:17753861: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=250.10ms min=48.55ms max=345.06ms count=4
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b8a077a9: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:b8a077a9: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:83329579: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:83329579: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=5788.52ms min=5788.52ms max=5788.52ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=384.71ms min=47.72ms max=622.32ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=168.69ms min=25.00ms max=315.82ms count=6
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:c2a91651: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:c2a91651: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=1167.65ms min=286.32ms max=2048.99ms count=2
+D/EGL_emulation( 6200): app_time_stats: avg=4527.97ms min=4527.97ms max=4527.97ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=584.41ms min=543.70ms max=625.13ms count=2
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:5a13a45c: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:5a13a45c: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=167.88ms min=17.96ms max=331.61ms count=6
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1349f40a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:1349f40a: onFailed at PHASE_CLIENT_VIEW_SERVED
+I/flutter ( 6200): STEP|TC19|PASS|11626|Counsellor registers a new student and receives a PIN
+D/EGL_emulation( 6200): app_time_stats: avg=206.00ms min=39.02ms max=428.50ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=196.03ms min=34.30ms max=322.08ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=4577.25ms min=4577.25ms max=4577.25ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=628.43ms min=616.72ms max=640.14ms count=2
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=175.76ms min=20.19ms max=368.92ms count=7
+D/EGL_emulation( 6200): app_time_stats: avg=211.95ms min=59.02ms max=518.76ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=96.78ms min=59.83ms max=204.65ms count=11
+D/EGL_emulation( 6200): app_time_stats: avg=100.28ms min=61.34ms max=197.49ms count=10
+D/EGL_emulation( 6200): app_time_stats: avg=87.91ms min=19.65ms max=213.74ms count=12
+D/EGL_emulation( 6200): app_time_stats: avg=602.08ms min=536.45ms max=667.70ms count=2
+D/EGL_emulation( 6200): app_time_stats: avg=7253.60ms min=7253.60ms max=7253.60ms count=1
+I/flutter ( 6200): STEP|TC20|PASS|10516|Counsellor manages career information including requirements and matching fields
+D/EGL_emulation( 6200): app_time_stats: avg=243.59ms min=80.45ms max=453.64ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=201.26ms min=60.02ms max=348.38ms count=6
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=173.91ms min=69.06ms max=325.39ms count=6
+I/flutter ( 6200): supabase.auth: INFO: Signing out user with scope: local 
+D/EGL_emulation( 6200): app_time_stats: avg=280.42ms min=208.24ms max=329.96ms count=4
+I/flutter ( 6200): STEP|TC21|PASS|4364|Counsellor logs out
+D/EGL_emulation( 6200): app_time_stats: avg=175.86ms min=42.44ms max=322.96ms count=7
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:ce53cc91: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:ce53cc91: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:a6b5a1ba: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:a6b5a1ba: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:73d3500d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:73d3500d: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:4b25428c: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:4b25428c: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6200): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{939c45 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6200): app_time_stats: avg=201.07ms min=34.85ms max=338.77ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=312.72ms min=265.88ms max=344.31ms count=4
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:8f3ee962: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6200): ng.sch.gssus.gss_counselling:8f3ee962: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6200): app_time_stats: avg=220.17ms min=14.28ms max=484.04ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=174.92ms min=67.89ms max=332.54ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=251.17ms min=99.24ms max=325.34ms count=4
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=239.88ms min=19.06ms max=616.20ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=12666.67ms min=12666.67ms max=12666.67ms count=1
+D/EGL_emulation( 6200): app_time_stats: avg=238.65ms min=26.30ms max=462.44ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=183.79ms min=43.32ms max=319.06ms count=6
+D/EGL_emulation( 6200): app_time_stats: avg=3133.21ms min=3133.21ms max=3133.21ms count=1
+I/flutter ( 6200): STEP|TC22|PASS|10800|Student receives the counsellor reply and the confirmed session
+D/EGL_emulation( 6200): app_time_stats: avg=466.88ms min=218.65ms max=620.92ms count=3
+D/EGL_emulation( 6200): app_time_stats: avg=179.04ms min=34.95ms max=317.10ms count=6
+W/WindowOnBackDispatcher( 6200): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 6200): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 6200): app_time_stats: avg=225.15ms min=75.31ms max=342.73ms count=5
+D/EGL_emulation( 6200): app_time_stats: avg=277.49ms min=60.17ms max=603.57ms count=4
+D/EGL_emulation( 6200): app_time_stats: avg=3877.02ms min=3877.02ms max=3877.02ms count=1
+I/flutter ( 6200): STEP|TC23|PASS|3904|Student reopens the last career test result from the Careers tab
+I/flutter ( 6200): 03:19 +1: (tearDownAll)
+I/Choreographer( 6200): Skipped 34 frames!  The application may be doing too much work on its main thread.
+I/flutter ( 6200): 03:20 +2: All tests passed!
+All tests passed.
